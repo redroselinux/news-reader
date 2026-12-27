@@ -1,0 +1,7 @@
+-I../include
+-std=c23
+-Werror
+-Wextra
+-Wall
+-Wno-unused-function
+-Wno-unused-but-set-parameter

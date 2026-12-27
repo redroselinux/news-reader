@@ -1,5 +1,5 @@
 CC      := gcc
-CFLAGS  := -O3 -std=c23 -Wall -Wextra
+CFLAGS  := -O3 -Wall -Wextra -Wno-unused-function -Wno-unused-but-set-parameter -Iinclude
 SRCS     = $(wildcard src/*.c)
 OBJS     = $(SRCS:src/%.c=build/%.o)
 TARGET  := news-reader
