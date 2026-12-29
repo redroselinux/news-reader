@@ -1,0 +1,12 @@
+TITLE: Car 4.0 released
+ACTION-NEEDED: true
+
+;
+Car has had a massive rewrite. 4.0 was released but 4.0.1 is latest because of a bug found right after release.
+
+In the next few days, expect most things not to function correctly. Redrose builds will fail, 
+Car 3.0 inits started failing since the 27th and and new Car 3.0 installs will start failing later today.
+
+If you run Redrose Linux right now, please wait a few days. Until further notice, do not update your system
+or perform any actions that involve Car (reinit, install, build, etc).
+;
