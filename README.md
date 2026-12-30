@@ -1,6 +1,6 @@
 # `news-reader`
 
-A CLI tool to read the latest Redrose Linux news, written in C.
+A CLI tool (and a header-only library) to read the latest Redrose Linux news, written in C.
 
 Full docs: https://docs.redroselinux.org/#/news-reader
 
@@ -9,7 +9,7 @@ Full docs: https://docs.redroselinux.org/#/news-reader
 If your Redrose system somehow does not have it installed:
 
 ```
-sudo car install news-reader
+car install news-reader
 ```
 
 ## `news/` structure

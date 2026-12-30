@@ -26,5 +26,7 @@ distclean: clean
 
 install: $(TARGET)
 	install -D -m 755 $(TARGET) $(DESTDIR)$(PREFIX)/bin/$(TARGET)
+	install -d $(DESTDIR)$(PREFIX)/include/news-reader
+	install -m 644 include/news-reader/* $(DESTDIR)$(PREFIX)/include/news-reader/
 
 .PHONY: all clean install distclean
